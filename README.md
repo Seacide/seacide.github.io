@@ -1,32 +1,68 @@
-# SEACIDE. — Engineering portfolio prototype
+# SEACIDE.
 
-A zero-dependency HTML/CSS/JS portfolio with conceptual 3D hardware previews, repository filtering, authorship labels, and optional Rust/WASM camera projection. No account or credentials are required for the local preview.
+**Independent Engineering Lab**
 
-## Preview
-Open `index.html` in a modern browser. The JS engine works immediately. To serve via HTTP: `python -m http.server 8000`, then open `http://localhost:8000`. Public GitHub loading requires internet access and GitHub API availability.
+Hardware · Embedded Systems · Firmware · Product Design
 
-## Publish to GitHub Pages
-1. Create a GitHub repository (e.g. `<username>.github.io` for a user site). Keep it private until you are ready to publish; Pages visibility is not necessarily the same as repository visibility.
-2. Upload the **contents** of this folder, including `.github/workflows/pages.yml`, to the `main` branch. The site is already configured for Seacide. Replace the sample entries in `demo` and the about section with verified project information as desired.
-3. Go to Settings → Pages → Build and deployment → Source → GitHub Actions. Run the workflow from Actions if it did not start automatically. The workflow tests Rust, compiles the WASM engine, and deploys `index.html` and `engine.wasm`.
-4. The deployed URL appears under Settings → Pages. A user site normally uses `https://<username>.github.io/`; a project site normally uses `https://<username>.github.io/<repository>/`.
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-ONLINE-8B5CF6?style=for-the-badge)](https://seacide.github.io)
+![Version](https://img.shields.io/badge/VERSION-0.4-111111?style=for-the-badge)
+![Rust](https://img.shields.io/badge/RUST-WASM-FF4545?style=for-the-badge)
 
-No deployment was performed during prototype creation. Do not include private repositories, credentials, unreleased schematics or other sensitive material in a public site.
+## About
 
-## Local Rust build (optional)
-Install Rust using rustup, then:
-```sh
-rustup target add wasm32-unknown-unknown
-cargo test --manifest-path engine/Cargo.toml
-cargo build --release --target wasm32-unknown-unknown --manifest-path engine/Cargo.toml
-cp engine/target/wasm32-unknown-unknown/release/seacide_engine.wasm engine.wasm
-python -m http.server 8000
-```
-Open the local HTTP URL; the viewer reports `RUST / WASM ACTIVE` when the compiled engine is loaded. Rust was not available in the prototype creation environment, so the supplied build and tests require verification on GitHub Actions or a Rust-enabled machine. JS fallback is intentional. Canvas renders the geometry; Rust computes orthographic projection/depth, not the entire rendering pipeline.
+SEACIDE is an independent engineering portfolio
+documenting hardware development, embedded systems,
+software experiments and product concepts.
 
-## Customize project data
-`demo` is an inline JS array to keep direct-file preview usable; `models` contains conceptual millimetre-scale geometry, not KiCad or STEP assets. A future production version can add a data JSON file and genuine KiCad-exported GLB or STEP-derived meshes; no real ECAD import is included here. The sample ESP32 boards are conceptual, not DRC-verified, and product dimensions are illustrative. Replace handmade/AI placeholder entries with actual code provenance and validation notes.
+An evolving collection of ideas, prototypes,
+experiments and engineering implementations.
 
-Public GitHub repositories are fetched client-side, up to the first 100, most recently updated first. Add repository topics `hardware`, `firmware`, `product`, `handmade`, or `ai-assisted` for categorization. Repositories lacking explicit authorship topics are marked unspecified. No private access or tokens are used. GitHub rate limits may apply.
+## Areas of Development
 
-Season selector uses Northern Hemisphere calendar seasons, supports manual overrides and Off, and respects reduced motion. The site uses no external fonts, libraries or images.
+- PCB design and electronic hardware
+- Embedded systems and microcontrollers
+- Digital audio systems
+- Firmware and software development
+- Product design and visualization
+- Experimental engineering
+
+## Website Features
+
+- Interactive 3D hardware previews
+- Rust-powered WebAssembly projection engine
+- GitHub repository integration
+- Handmade and AI-assisted code classification
+- Animated light and dark themes
+- Dynamic seasonal effects
+- Responsive neo-brutalist interface
+
+## Technical Architecture
+
+| Component | Technology |
+|---|---|
+| Frontend | HTML, CSS, JavaScript |
+| Computation | Rust / WebAssembly |
+| Integration | GitHub REST API |
+| Deployment | GitHub Actions |
+| Hosting | GitHub Pages |
+| Data | JSON |
+
+## Development Philosophy
+
+Design. Build. Test. Iterate.
+
+Projects are documented with attention to technical
+accuracy, experimentation and transparent authorship.
+
+Conceptual models and unvalidated prototypes are
+distinguished from completed engineering work.
+
+## Connect
+
+- Portfolio: https://seacide.github.io
+- GitHub: https://github.com/Seacide
+- Contact: https://seacide.github.io/contact.html
+
+---
+
+**SEACIDE. — Independent Engineering Lab**
