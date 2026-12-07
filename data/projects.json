@@ -20,6 +20,8 @@
     "firmwareEditPath": "",
     "codeState": "Unassessed",
     "codeUrl": "",
-    "codeEditPath": ""
+    "codeEditPath": "",
+    "modelPath": "projects/esp32-audio-player/esp32-audio-player.glb",
+    "stepPath": ""
   }
 ]
