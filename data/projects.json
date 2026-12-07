@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "name": "ESP32-S3 Digital Audio Player",
+    "desc": "A custom four-layer PCB designed for an ESP32-S3-based embedded digital audio player. The design integrates a PCM5102 DAC module, microSD storage, physical control buttons and onboard 3.3 V power regulation.\n\nDeveloped in KiCad as an independent hardware engineering project, focusing on embedded audio, compact PCB layout and peripheral integration. Currently in the prototype and validation stage.",
+    "kind": "hardware",
+    "origin": "manual",
+    "status": "Prototype",
+    "tech": "https://chatgpt.com/c/6b16509e-c4f4-83ec-ab49-36249b56e50f#:~:text=ESP32%2DS3%2C%20PCM5102%2C%20I%C2%B2S%2C%20microSD%2C%20KiCad",
+    "url": "",
+    "visibility": "Published",
+    "lab": "Enabled",
+    "pcbPath": "projects/esp32-audio-player/training project Esp32.kicad_pcb",
+    "schematicPath": "projects/esp32-audio-player/training project Esp32.kicad_sch",
+    "kicadProjectPath": "projects/esp32-audio-player/training project Esp32.kicad_pro",
+    "pcbState": "Unassessed",
+    "pcbUrl": "",
+    "pcbEditPath": "",
+    "firmwareState": "Unassessed",
+    "firmwareUrl": "",
+    "firmwareEditPath": "",
+    "codeState": "Unassessed",
+    "codeUrl": "",
+    "codeEditPath": ""
+  }
+]
