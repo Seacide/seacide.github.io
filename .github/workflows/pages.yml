@@ -22,7 +22,10 @@ jobs:
           cargo +stable test --manifest-path engine/Cargo.toml
           cargo +stable build --release --target wasm32-unknown-unknown --manifest-path engine/Cargo.toml
           mkdir -p dist
-          cp index.html dist/
+          cp index.html contact.html owner.html dist/
+          for dir in data assets projects; do
+            if [ -d "$dir" ]; then cp -R "$dir" dist/; fi
+          done
           cp engine/target/wasm32-unknown-unknown/release/seacide_engine.wasm dist/engine.wasm
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
