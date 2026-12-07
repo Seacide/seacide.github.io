@@ -25,7 +25,7 @@
     "stepPath": ""
   },
   {
-    "name": "S3-MicroFC — Miniature UAV Flight Controller",
+    "name": "S3-MicroFC — Miniature UAV Flight Controller (Rev.2)",
     "desc": "A compact, lightweight flight controller designed for sub-250 g UAV platforms, powered by the ESP32-S3 N16R8. Features dual Bosch BMI088 IMUs for redundant inertial sensing, a BMP390 barometric pressure sensor, independent SPI and I²C interfaces, external GPS and telemetry connectivity, four ESC outputs and FlySky iBUS receiver support. The design utilizes a 40 × 36 mm, four-layer PCB with single-sided component placement, optimized for compact UAV integration. Currently in development, with PCB routing and hardware validation pending.",
     "kind": "hardware",
     "origin": "unknown",
