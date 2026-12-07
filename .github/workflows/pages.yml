@@ -1,0 +1,39 @@
+name: Build and deploy portfolio
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare Rust
+        run: rustup toolchain install stable --profile minimal --target wasm32-unknown-unknown
+      - name: Test projection and build WebAssembly
+        run: |
+          cargo +stable test --manifest-path engine/Cargo.toml
+          cargo +stable build --release --target wasm32-unknown-unknown --manifest-path engine/Cargo.toml
+          mkdir -p dist
+          cp index.html dist/
+          cp engine/target/wasm32-unknown-unknown/release/seacide_engine.wasm dist/engine.wasm
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
