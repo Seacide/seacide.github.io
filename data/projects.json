@@ -50,7 +50,7 @@
     "codeEditPath": ""
   },
   {
-    "name": "RP2040-QuadESC — 4-in-1 40A 6S Electronic Speed Controller",
+    "name": "RP2040-QuadESC — 4-in-1 40A 6S Electronic Speed Controller (Rev.1) (Failed)))",
     "desc": "A compact 4-in-1 brushless electronic speed controller designed for integration with the S3-MicroFC flight controller. The architecture features four independent RP2040 microcontrollers, four DRV8323S three-phase gate drivers, and 24 high-efficiency 60 V N-channel MOSFETs.\n\nDesigned for 6S LiPo operation with a target current rating of 40 A per motor, the board incorporates current sensing, planned DShot communication, thermal protection and a dedicated 6-pin JST-GH flight controller interface.\n\nThe 40 × 36 mm, six-layer PCB utilizes double-sided component placement and a matching mounting pattern for direct integration with the S3-MicroFC avionics stack. Currently undergoing electrical design and mechanical development, with firmware and performance validation pending.",
     "kind": "hardware",
     "origin": "manual",
