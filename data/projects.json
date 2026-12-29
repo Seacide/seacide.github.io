@@ -89,7 +89,7 @@
     "pcbPath": "",
     "schematicPath": "",
     "kicadProjectPath": "",
-    "pcbState": "Unassessed",
+    "pcbState": "Available",
     "pcbUrl": "https://github.com/Seacide/S31-PROTOT-ESP32-S31-Digital-Audio-Player/tree/main/Manufacturing",
     "pcbEditPath": "",
     "firmwareState": "Unassessed",
