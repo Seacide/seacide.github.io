@@ -1,0 +1,7 @@
+[
+  {
+    "name": "S31-PROTOT-ESP32-S31-Digital-Audio-Player",
+    "description": "Open-source ESP32-S31 digital audio player. KiCad source and fabrication files are ready. I haven’t fabricated or tested the board yet due to cost. No firmware is included. Feel free to use, modify, or build the design.",
+    "language": ""
+  }
+]
