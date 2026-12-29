@@ -73,5 +73,30 @@
     "codeState": "Unassessed",
     "codeUrl": "",
     "codeEditPath": ""
+  },
+  {
+    "name": "S31 PROTOT — ESP32-S31 Digital Audio Player (Rev.2)",
+    "desc": "An open-source digital audio player designed around the ESP32-S31-WROOM-1, featuring a socketed Adafruit PCM5122 I²S DAC module and a dedicated OPA1622 headphone amplifier. The compact 70 × 40 mm four-layer PCB is designed for standalone Wi-Fi audio streaming, microSD playback, digital volume control and external playback controls.\n\nDesigned in KiCad 10. Fabrication files are prepared, but manufacturing and physical testing remain pending due to budget constraints. Firmware development has not yet started. Community contributions and hardware testing are welcome.",
+    "kind": "hardware",
+    "origin": "unknown",
+    "status": "Prototype",
+    "tech": "ESP32-S31, Adafruit PCM5122, OPA1622, KiCad 10, I2S, I2C, USB-C, microSD, Wi-Fi, 4-Layer PCB",
+    "url": "https://github.com/Seacide/S31-PROTOT-ESP32-S31-Digital-Audio-Player",
+    "visibility": "Published",
+    "lab": "Enabled",
+    "modelPath": "projects/s31-protot/S31-Rev2-Assembly.glb",
+    "stepPath": "",
+    "pcbPath": "",
+    "schematicPath": "",
+    "kicadProjectPath": "",
+    "pcbState": "Unassessed",
+    "pcbUrl": "https://github.com/Seacide/S31-PROTOT-ESP32-S31-Digital-Audio-Player/tree/main/Manufacturing",
+    "pcbEditPath": "",
+    "firmwareState": "Unassessed",
+    "firmwareUrl": "",
+    "firmwareEditPath": "",
+    "codeState": "Not ready",
+    "codeUrl": "",
+    "codeEditPath": ""
   }
 ]
